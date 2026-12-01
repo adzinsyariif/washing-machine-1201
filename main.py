@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "I'm not broken, I'm just unbalanced because of your wet towel on the spin cycle."
+LINE = "I'm not shaking because I'm broken — I'm being held hostage by one wet towel clinging to my drum at 1,400 rpm."
 
 
 def main() -> None:
